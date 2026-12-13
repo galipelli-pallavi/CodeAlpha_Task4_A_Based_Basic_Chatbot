@@ -1,16 +1,16 @@
-🤖 Basic Chatbot Using Python
+**🤖 Basic Chatbot Using Python**
 
-📌 Project Overview
+**📌 Project Overview**
 
 This project is a simple rule-based chatbot developed using Python as part of the CodeAlpha Python Programming Internship.
 
 The chatbot interacts with users through text-based conversations and provides predefined responses to simple messages such as "Hello", "How are you?", and "Bye".
 
-🎯 Project Objective
+**🎯 Project Objective**
 
 The main objective of this project is to understand how a basic chatbot works using Python programming concepts such as conditional statements, functions, loops, and user input/output.
 
-✨ Features
+**✨ Features**
 
 - Greets users with a welcome message.
 - Responds to predefined user messages.
@@ -20,13 +20,13 @@ The main objective of this project is to understand how a basic chatbot works us
 - Continues conversations until the user types "bye".
 - Displays a goodbye message when the conversation ends.
 
-🛠️ Technologies Used
+**🛠️ Technologies Used**
 
 - Python
 - Random Module
 - VS Code
 
-🧠 Key Concepts Used
+**🧠 Key Concepts**
 
 - Functions
 - While Loop
@@ -35,7 +35,7 @@ The main objective of this project is to understand how a basic chatbot works us
 - String Handling
 - Random Module
 
-💻 How to Run the Project
+**💻 How to Run the Project**
 
 1. Clone or download this repository.
 2. Open the project folder in VS Code.
@@ -46,7 +46,7 @@ python chatbot.py
 
 5. Start chatting with the chatbot!
 
-💬 Sample Interaction
+**💬 Sample Interaction**
 
 Bot: Hello! I am your virtual assistant.
 Bot: You can ask me simple questions.
@@ -62,7 +62,7 @@ Bot: I am fine, thank you!
 You: Bye
 Bot: Goodbye! Have a nice day!
 
-🎓 Internship Details
+**🎓 Internship Details**
 
 Internship: CodeAlpha
 
@@ -70,8 +70,8 @@ Domain: Python Programming
 
 Task: Task 4 – A rule Based Basic Chatbot
 
-👩‍💻 Author
+**👩‍💻 Author**
 
-Pallavi Galipelli
+**Pallavi Galipelli**
 
 Thank you for visiting my project! ⭐
