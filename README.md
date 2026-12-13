@@ -40,7 +40,7 @@ The main objective of this project is to understand how a basic chatbot works us
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/CodeAlpha-Basic-Chatbot.git
+git clone https://github.com/pallavigalipelli/CodeAlpha-Basic-Chatbot.git
 ```
 
 ### 2. Navigate to the Project Folder
