@@ -15,6 +15,11 @@ responses = {
     "hi": ["Hello!", "Hi there!"],
     "how are you": ["I am fine, thank you!", "Doing great! How about you?"],
     "what is your name": ["I am a Python chatbot."],
+    "good morning": ["Good morning! Have a great day!"],
+    "good afternoon": ["Good afternoon! How can I help you?"],
+    "good evening": ["Good evening! Nice to meet you!"],
+    "good night": ["Good night! Sweet dreams!"],
+    "what can you do": ["I can answer simple questions and chat with you!"],
     "thank you": ["You're welcome!", "Happy to help!"],
     "bye": ["Goodbye! Have a nice day!"]
 }
