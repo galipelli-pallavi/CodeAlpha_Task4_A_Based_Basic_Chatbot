@@ -35,16 +35,49 @@ The main objective of this project is to understand how a basic chatbot works us
 - String Handling
 - Random Module
 
-**💻 How to Run the Project**
+## Setup and Run
 
-1. Clone or download this repository.
-2. Open the project folder in VS Code.
-3. Open the terminal.
-4. Run the following command:
+### 1. Clone the Repository
 
+```bash
+git clone https://github.com/YOUR-USERNAME/CodeAlpha-Basic-Chatbot.git
+```
+
+### 2. Navigate to the Project Folder
+
+```bash
+cd CodeAlpha-Basic-Chatbot
+```
+
+### 3. Install Python
+
+Make sure Python 3 is installed on your system.
+
+Check Python version:
+
+```bash
+python --version
+```
+
+### 4. Run the Chatbot
+
+```bash
 python chatbot.py
+```
 
-5. Start chatting with the chatbot!
+### 5. Interact with the Chatbot
+
+- Type `Hello` to start a conversation.
+- Type `How are you` to get a response.
+- Type `help` to see available commands.
+- Type `bye` to exit the chatbot.
+
+### Requirements
+
+- Python 3.x
+- VS Code or any Python IDE
+
+**No external libraries are required.**
 
 **💬 Sample Interaction**
 
