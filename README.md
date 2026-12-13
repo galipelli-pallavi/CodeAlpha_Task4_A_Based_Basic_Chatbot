@@ -65,19 +65,6 @@ python --version
 python chatbot.py
 ```
 
-### 5. Interact with the Chatbot
-
-- Type `Hello` to start a conversation.
-- Type `How are you` to get a response.
-- Type `help` to see available commands.
-- Type `bye` to exit the chatbot.
-
-### Requirements
-
-- Python 3.x
-- VS Code or any Python IDE
-
-**No external libraries are required.**
 
 **💬 Sample Interaction**
 
