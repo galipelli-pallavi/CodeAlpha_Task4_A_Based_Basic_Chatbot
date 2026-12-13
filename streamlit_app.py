@@ -20,7 +20,7 @@ responses = {
     "good evening": ["Good evening! Nice to meet you!"],
     "good night": ["Good night! Sweet dreams!"],
     "what can you do": ["I can answer simple questions and chat with you!"],
-    "thank you": ["You're welcome!", "Happy to help!"],
+    "thank you": ["You're welcome!"],
     "bye": ["Goodbye! Have a nice day!"]
 }
 
